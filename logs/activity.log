@@ -1,0 +1,120 @@
+[+  22029us] PRODUCER   id=3   PRODUCED      val=3000    buf=1/8
+[+  22113us] CONSUMER   id=3   CONSUMED      val=3000    buf=0/8
+[+  43980us] PRODUCER   id=1   PRODUCED      val=1000    buf=1/8
+[+  45135us] CONSUMER   id=1   CONSUMED      val=1000    buf=0/8
+[+  83832us] PRODUCER   id=2   PRODUCED      val=2000    buf=1/8
+[+  83934us] CONSUMER   id=2   CONSUMED      val=2000    buf=0/8
+[+  92686us] PRODUCER   id=3   PRODUCED      val=3001    buf=1/8
+[+  92872us] CONSUMER   id=3   CONSUMED      val=3001    buf=0/8
+[+ 141124us] PRODUCER   id=1   PRODUCED      val=1001    buf=1/8
+[+ 141147us] CONSUMER   id=1   CONSUMED      val=1001    buf=0/8
+[+ 145030us] PRODUCER   id=3   PRODUCED      val=3002    buf=1/8
+[+ 147302us] CONSUMER   id=3   CONSUMED      val=3002    buf=0/8
+[+ 150113us] PRODUCER   id=2   PRODUCED      val=2001    buf=1/8
+[+ 150124us] CONSUMER   id=2   CONSUMED      val=2001    buf=0/8
+[+ 176369us] PRODUCER   id=1   PRODUCED      val=1002    buf=1/8
+[+ 176505us] CONSUMER   id=1   CONSUMED      val=1002    buf=0/8
+[+ 203426us] PRODUCER   id=3   PRODUCED      val=3003    buf=1/8
+[+ 203464us] CONSUMER   id=3   CONSUMED      val=3003    buf=0/8
+[+ 228547us] PRODUCER   id=2   PRODUCED      val=2002    buf=1/8
+[+ 228564us] CONSUMER   id=2   CONSUMED      val=2002    buf=0/8
+[+ 236487us] PRODUCER   id=1   PRODUCED      val=1003    buf=1/8
+[+ 236587us] CONSUMER   id=1   CONSUMED      val=1003    buf=0/8
+[+ 248507us] PRODUCER   id=3   PRODUCED      val=3004    buf=1/8
+[+ 248555us] CONSUMER   id=3   CONSUMED      val=3004    buf=0/8
+[+ 276009us] PRODUCER   id=3   PRODUCED      val=3005    buf=1/8
+[+ 276207us] CONSUMER   id=3   CONSUMED      val=3005    buf=0/8
+[+ 298632us] PRODUCER   id=1   PRODUCED      val=1004    buf=1/8
+[+ 298676us] CONSUMER   id=1   CONSUMED      val=1004    buf=0/8
+[+ 325142us] PRODUCER   id=2   PRODUCED      val=2003    buf=1/8
+[+ 325156us] CONSUMER   id=2   CONSUMED      val=2003    buf=0/8
+[+ 332114us] PRODUCER   id=1   PRODUCED      val=1005    buf=1/8
+[+ 332574us] CONSUMER   id=1   CONSUMED      val=1005    buf=0/8
+[+ 339254us] PRODUCER   id=3   PRODUCED      val=3006    buf=1/8
+[+ 339493us] CONSUMER   id=3   CONSUMED      val=3006    buf=0/8
+[+ 348440us] PRODUCER   id=2   PRODUCED      val=2004    buf=1/8
+[+ 348507us] CONSUMER   id=2   CONSUMED      val=2004    buf=0/8
+[+ 380518us] PRODUCER   id=3   PRODUCED      val=3007    buf=1/8
+[+ 380616us] CONSUMER   id=3   CONSUMED      val=3007    buf=0/8
+[+ 394064us] PRODUCER   id=1   PRODUCED      val=1006    buf=1/8
+[+ 394149us] CONSUMER   id=1   CONSUMED      val=1006    buf=0/8
+[+ 415879us] PRODUCER   id=1   PRODUCED      val=1007    buf=1/8
+[+ 415885us] CONSUMER   id=1   CONSUMED      val=1007    buf=0/8
+[+ 436750us] PRODUCER   id=2   PRODUCED      val=2005    buf=1/8
+[+ 436920us] CONSUMER   id=2   CONSUMED      val=2005    buf=0/8
+[+ 465840us] PRODUCER   id=3   PRODUCED      val=3008    buf=1/8
+[+ 465851us] CONSUMER   id=3   CONSUMED      val=3008    buf=0/8
+[+ 466973us] PRODUCER   id=2   PRODUCED      val=2006    buf=1/8
+[+ 466991us] CONSUMER   id=2   CONSUMED      val=2006    buf=0/8
+[+ 498968us] PRODUCER   id=1   PRODUCED      val=1008    buf=1/8
+[+ 499139us] CONSUMER   id=1   CONSUMED      val=1008    buf=0/8
+[+ 513312us] PRODUCER   id=2   PRODUCED      val=2007    buf=1/8
+[+ 513319us] CONSUMER   id=2   CONSUMED      val=2007    buf=0/8
+[+ 530232us] PRODUCER   id=3   PRODUCED      val=3009    buf=1/8
+[+ 530283us] CONSUMER   id=3   CONSUMED      val=3009    buf=0/8
+[+ 555706us] PRODUCER   id=3   PRODUCED      val=3010    buf=1/8
+[+ 556407us] CONSUMER   id=3   CONSUMED      val=3010    buf=0/8
+[+ 558662us] PRODUCER   id=1   PRODUCED      val=1009    buf=1/8
+[+ 559454us] CONSUMER   id=1   CONSUMED      val=1009    buf=0/8
+[+ 579150us] PRODUCER   id=2   PRODUCED      val=2008    buf=1/8
+[+ 579223us] CONSUMER   id=2   CONSUMED      val=2008    buf=0/8
+[+ 596003us] PRODUCER   id=1   PRODUCED      val=1010    buf=1/8
+[+ 596392us] CONSUMER   id=1   CONSUMED      val=1010    buf=0/8
+[+ 598355us] PRODUCER   id=3   PRODUCED      val=3011    buf=1/8
+[+ 598847us] CONSUMER   id=3   CONSUMED      val=3011    buf=0/8
+[+ 652856us] PRODUCER   id=2   PRODUCED      val=2009    buf=1/4
+[+ 652914us] CONSUMER   id=2   CONSUMED      val=2009    buf=0/4
+[+ 664575us] PRODUCER   id=1   PRODUCED      val=1011    buf=1/4
+[+ 664690us] CONSUMER   id=1   CONSUMED      val=1011    buf=0/4
+[+ 676775us] PRODUCER   id=3   PRODUCED      val=3012    buf=1/4
+[+ 676830us] CONSUMER   id=3   CONSUMED      val=3012    buf=0/4
+[+ 677065us] PRODUCER   id=2   PRODUCED      val=2010    buf=1/4
+[+ 677110us] CONSUMER   id=2   CONSUMED      val=2010    buf=0/4
+[+ 694937us] PRODUCER   id=1   PRODUCED      val=1012    buf=1/4
+[+ 695012us] CONSUMER   id=1   CONSUMED      val=1012    buf=0/4
+[+ 728323us] PRODUCER   id=3   PRODUCED      val=3013    buf=1/4
+[+ 728540us] CONSUMER   id=3   CONSUMED      val=3013    buf=0/4
+[+ 756541us] PRODUCER   id=3   PRODUCED      val=3014    buf=1/4
+[+ 756553us] CONSUMER   id=3   CONSUMED      val=3014    buf=0/4
+[+ 760071us] PRODUCER   id=1   PRODUCED      val=1013    buf=1/4
+[+ 760381us] CONSUMER   id=1   CONSUMED      val=1013    buf=0/4
+[+ 768227us] PRODUCER   id=2   PRODUCED      val=2011    buf=1/4
+[+ 769075us] CONSUMER   id=2   CONSUMED      val=2011    buf=0/4
+[+ 781150us] PRODUCER   id=3   PRODUCED      val=3015    buf=1/4
+[+ 781410us] CONSUMER   id=3   CONSUMED      val=3015    buf=0/4
+[+ 810208us] PRODUCER   id=1   PRODUCED      val=1014    buf=1/4
+[+ 810238us] CONSUMER   id=1   CONSUMED      val=1014    buf=0/4
+[+ 816204us] PRODUCER   id=2   PRODUCED      val=2012    buf=1/4
+[+ 816378us] CONSUMER   id=2   CONSUMED      val=2012    buf=0/4
+[+ 832866us] PRODUCER   id=1   PRODUCED      val=1015    buf=1/4
+[+ 832891us] CONSUMER   id=1   CONSUMED      val=1015    buf=0/4
+[+ 861720us] PRODUCER   id=3   PRODUCED      val=3016    buf=1/4
+[+ 861726us] CONSUMER   id=3   CONSUMED      val=3016    buf=0/4
+[+ 887133us] PRODUCER   id=3   PRODUCED      val=3017    buf=1/4
+[+ 887220us] CONSUMER   id=3   CONSUMED      val=3017    buf=0/4
+[+ 894064us] PRODUCER   id=2   PRODUCED      val=2013    buf=1/4
+[+ 894097us] CONSUMER   id=2   CONSUMED      val=2013    buf=0/4
+[+ 923451us] PRODUCER   id=1   PRODUCED      val=1016    buf=1/4
+[+ 923605us] CONSUMER   id=1   CONSUMED      val=1016    buf=0/4
+[+ 954556us] PRODUCER   id=1   PRODUCED      val=1017    buf=1/4
+[+ 954703us] CONSUMER   id=1   CONSUMED      val=1017    buf=0/4
+[+ 974371us] PRODUCER   id=2   PRODUCED      val=2014    buf=1/4
+[+ 975142us] CONSUMER   id=2   CONSUMED      val=2014    buf=0/4
+[+ 983981us] PRODUCER   id=3   PRODUCED      val=3018    buf=1/4
+[+ 983996us] CONSUMER   id=3   CONSUMED      val=3018    buf=0/4
+[+1025808us] PRODUCER   id=2   PRODUCED      val=2015    buf=1/4
+[+1026928us] CONSUMER   id=2   CONSUMED      val=2015    buf=0/4
+[+1045143us] PRODUCER   id=1   PRODUCED      val=1018    buf=1/4
+[+1045266us] PRODUCER   id=3   PRODUCED      val=3019    buf=2/4
+[+1045453us] CONSUMER   id=1   CONSUMED      val=1018    buf=1/4
+[+1045482us] CONSUMER   id=3   CONSUMED      val=3019    buf=0/4
+[+1059649us] PRODUCER   id=2   PRODUCED      val=2016    buf=1/4
+[+1059889us] CONSUMER   id=2   CONSUMED      val=2016    buf=0/4
+[+1099983us] PRODUCER   id=2   PRODUCED      val=2017    buf=1/4
+[+1100272us] CONSUMER   id=2   CONSUMED      val=2017    buf=0/4
+[+1104144us] PRODUCER   id=1   PRODUCED      val=1019    buf=1/4
+[+1104372us] CONSUMER   id=1   CONSUMED      val=1019    buf=0/4
+[+1149567us] PRODUCER   id=2   PRODUCED      val=2018    buf=1/4
+[+1150117us] CONSUMER   id=2   CONSUMED      val=2018    buf=0/4
+[+1242815us] PRODUCER   id=2   PRODUCED      val=2019    buf=1/4
+[+1242836us] CONSUMER   id=2   CONSUMED      val=2019    buf=0/4
